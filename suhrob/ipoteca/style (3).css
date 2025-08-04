@@ -1,0 +1,1626 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* main styling */
+html,
+body {
+    font-family: sans-serif;
+}
+
+.azik {
+    width: 100%;
+    height: 600px;
+    background-image: url(../img/j1ujuu4w1gvy2mrt1hbqy7hw2gcmasrw.jpg);
+    background-position: center;
+}
+
+.top {
+    width: 50%;
+    height: 60px;
+    float: left;
+}
+
+.top i {
+    color: white;
+    margin-left: 200px;
+    font-size: 20px;
+}
+
+.top h1 {
+    color: white;
+    font-size: 14px;
+    margin-top: -18px;
+    margin-left: 235px;
+}
+
+.top p {
+    color: white;
+    margin-top: -39px;
+    margin-left: 359px;
+}
+
+.mrazik {
+    margin-left: 360px;
+}
+
+.top h2 {
+    color: white;
+    font-size: 15px;
+    margin-top: -18px;
+    margin-left: 470px;
+}
+
+.top h3 {
+    color: white;
+    font-size: 15px;
+    margin-top: -38px;
+    margin-left: 580px;
+}
+
+.look {
+    width: 93%;
+    height: 60px;
+    margin-top: -60px;
+    margin-left: 600px;
+}
+
+.look i {
+    margin-right: -270px;
+}
+
+.look hr {
+    margin-top: -20px;
+    margin-left: 234px;
+}
+
+.poor {
+   
+    width: 69%;
+    height: 60px;
+    margin-top: -59px;
+    margin-left: 978px;
+}
+
+.did i {
+    width: 10%;
+    height: 60px;
+    float: left;
+    font-size: 24px;
+    margin-left: 25px;
+    margin-top: 14px;
+}
+
+.took i {
+    width: 10px;
+    height: 60px;
+    float: left;
+    font-size: 22px;
+    margin-left: -20px;
+    margin-top: 15px;
+}
+
+.flesh i {
+    width: 10%;
+    height: 60px;
+    float: left;
+    font-size: 24px;
+    margin-top: 14px;
+    margin-left: 15px
+}
+
+.face i {
+    width: 10%;
+    height: 60px;
+    float: left;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-left: -20px;
+}
+
+
+.vip select {
+    border-radius: 15px;
+    color: green;
+    margin-top: 15px;
+    font-size: 18px;
+    margin-left: 120px;
+}
+
+.cup {
+    width: 100%;
+    height: 100px;  
+}
+
+.clach { 
+    width: 40%;
+    height: 110px;
+    margin-left: 150px;
+    margin-top: -20px;
+    float: left;
+}
+
+.want {
+    width: 25%;
+    height: 50px;
+    margin-left: 550px;
+    margin-top: -80px;
+    background-color: white;
+    border-radius: 26px;
+    float: left;
+}
+
+.chip {
+    margin-left: 335px;
+    margin-top: -17px;
+}
+
+.want input {
+    height: 20px;
+    margin-left: 10px;
+    margin-top: 15px;
+    background-color: transparent;
+    border: 0;
+}
+
+.deep {
+    width: 8%;
+    height: 50px;
+    background-color: rgb(61, 162, 27);
+    border-radius: 35px;
+    float: left;
+    margin-left: 1230px;
+    margin-top: -77px;
+}
+
+.deep i {
+    color: white;
+    font-size: 25px;
+    margin-left: 20px;
+    margin-top: 12px;
+}
+
+.deep select {
+    background-color: rgb(61, 162, 27);
+    border: 0;
+    margin-top: -10px;
+    color: white;
+    padding-top: 10px;
+}
+
+.en {
+    padding-top: 20px;
+}
+
+.umnik {
+    width: 100%;
+    height: 100px;
+}
+
+.stage {
+    width: 78%;
+    height: 66px;
+    margin-left: 180px;
+    background-color: white;
+    border-radius: 40px;
+}
+
+li {
+    display: inline-block;
+    position: center;
+    margin-top: 25px;
+    text-align: center;
+    margin-left: 74px;
+}
+
+.mikro {
+    width: 100%;
+    height: 200px;
+    color: white;
+}
+
+.mikroo h1 {
+    margin-top: 45px;
+    margin-left: 220px;
+    font-size: 35px;
+}
+
+.mikroo p {
+    margin-top: 5px;
+    margin-left: 220px;
+    font-size: 25px;
+}
+
+button {
+    width: 120px;
+    height: 60px;
+    font-size: 20px;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-left: 220px;
+    background-color: rgba(241, 107, 40, 0.922);
+    border: 0;
+    color: white;
+}
+
+button:hover {
+    background-color: rgb(61, 162, 27);
+}
+
+.gost {
+    width: 100%;
+    height: 1000px;
+}
+
+.moon {
+    width: 100%;
+    height: 400px;
+}
+
+.sunn {
+    width: 45%;
+    height: 400px;
+    float: left;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin-left: 50px;
+    margin-top: 40px;
+    border-radius: 30px;
+}
+
+.sunn i {
+    font-size: 70px;
+    margin-top: 80px;
+    margin-left: 120px;
+}
+
+.sunn h1 {
+    font-size: 25px;
+    text-align: center;
+    margin-top: -50px;
+    margin-left: -50px;
+}
+
+.sunn ul  {
+    margin-left: 120px;
+    margin-top: -25px;
+    color: green;
+}
+
+.mirkuri {
+    width: 45%;
+    height: 400px;
+    float: right;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;;
+    margin-right: 70px;
+    margin-top: 40px;
+    border-radius: 30px;
+}
+
+.mirkuri i {
+    font-size: 70px;
+    margin-top: 80px;
+    margin-left: 90px;
+    color: rgb(77, 148, 77);
+}
+
+.mirkuri h1 {
+    font-size: 25px;
+    text-align: center;
+    margin-top: -50px;
+    margin-left: -40px;
+}
+
+.mirkuri ul {
+    margin-left: 120px;
+    margin-top: -25px;
+    color: green;
+}
+
+.saturn {
+    width: 100%;
+    height: 400px;
+    margin-top: 130px;
+}
+
+.vinera {
+    width: 45%;
+    height: 400px;
+    float: left;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin-left: 50px;
+    margin-top: -3px;
+    border-radius: 30px;
+}
+
+.vinera i {
+    font-size: 60px;
+    margin-top: 80px;
+    margin-left: 110px;
+    color: rgb(77, 148, 77);
+}
+
+.vinera h1 {
+    font-size: 20px;
+    text-align: center;
+    margin-top: -50px;
+    margin-left: -5px;
+}
+
+.vinera ul {
+    margin-left: 120px;
+    margin-top: -25px;
+    color: green;
+}
+
+
+.earth {
+    width: 45%;
+    height: 400px;
+    float: left;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin-left: 40px;
+    margin-top: -5px;
+    border-radius: 30px;
+}
+
+.earth i {
+    font-size: 60px;
+    margin-top: 80px;
+    margin-left: 110px;
+    color: rgb(77, 148, 77);
+}
+
+
+.earth h1 {
+    font-size: 20px;
+    text-align: center;
+    margin-top: -48px;
+    margin-left: -44px;
+}   
+
+.earth ul {
+    margin-left: 118px;
+    margin-top: -14px;
+    color: green;
+}
+
+.etap2 {
+    width: 100%;
+    height: 600px;
+    background-color: rgb(221, 230, 235);
+}
+
+.etap3 h1 {
+    font-size: 30px;
+    margin-left: 90px;
+}
+
+.etap4 {
+    width: 26%;
+    height: 380px;
+    float: left;
+    background-color: white;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    margin-top: 20px;
+    margin-left: 90px;
+    border-radius: 30px;
+}
+
+.etap4 img {
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+}
+
+.etap4 h1 {
+    color: black;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.etap4 h1:hover {
+    color: green;
+}
+
+.etapp {
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+.etap4 p {
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.arrow {
+    margin-left: 310px;
+    margin-top: -35px;
+    position: relative;
+    font-size: 40px;
+    animation: moveArrow 1s infinite alternate ease-in-out;
+}
+  
+  @keyframes moveArrow {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(20px);
+    }
+}
+
+.etap5 {
+    width: 26%;
+    height: 380px;
+    float: left;
+    background-color: white;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    margin-top: 20px;
+    margin-left: 100px;
+    border-radius: 30px;
+}
+
+.etap5 img {
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+}
+
+.etap5 h1 {
+    color: black;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.etap5 h1:hover {
+    color: green;
+}
+
+.etaps {
+    margin-top: 58px;
+    margin-left: 20px;
+}
+
+.etap5 p {
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.frick {
+    margin-left: 310px;
+    margin-top: -35px;
+    position: relative;
+    font-size: 40px;
+    animation: moveArrow 1s infinite alternate ease-in-out;
+}
+  
+  @keyframes moveArrow {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(20px);
+    }
+}
+
+.etap6 {
+    width: 26%;
+    height: 380px;
+    float: left;
+    background-color: white;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    margin-top: 20px;
+    margin-left: 100px;
+    border-radius: 30px;
+}
+
+.etap6 img {
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+}
+
+.etap6 h1 {
+    color: black;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.etap6 h1:hover {
+    color: green;
+}
+
+.etapss {
+    margin-top: 22px;
+    margin-left: 20px;
+}
+
+.etap6 p {
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.arroww {
+    margin-left: 310px;
+    margin-top: -35px;
+    position: relative;
+    font-size: 40px;
+    animation: moveArrow 1s infinite alternate ease-in-out;
+}
+  
+  @keyframes moveArrow {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(20px);
+    }
+}
+
+.etap7 {
+    width: 100%;
+    height: 550px;
+}
+
+.etap8 {
+    width: 85%;
+    height: 450px;
+    background-color: rgb(243, 250, 254);
+    margin-top: 100px;
+    margin-left: 130px;
+    border-radius: 40px;
+    box-shadow:  rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.etap9 {
+    width: 55%;
+    height: 450px;
+    float: left;
+}
+
+.etap9 h2 {
+    font-size: 26px;
+    margin-top: 45px;
+    margin-left: 50px;
+}
+
+.etap9 span {
+    margin-left: 52px;
+}
+
+.etap10 {
+    width: 15%;
+    height: 300px;
+    margin-top: 36px;
+    margin-left: 30px;
+}
+
+.etap10 ul li {
+    margin-left: 20px;
+    font-size: 25px;
+    color: gray;
+}
+
+.etap12 {
+    width: 15%;
+    height: 300px;
+    margin-top: -270px;
+    margin-left: 130px;
+    float: left;
+}
+
+.etap12 ul {
+    margin-top: 4px;
+    margin-left: 20px;
+}
+
+.etap12  li {
+    margin-top: 30px;
+    margin-left: 20px;
+    font-size: 20px;
+    color: black;
+}
+
+.etap13 {
+    width: 20%;
+    height: 300px;
+    margin-top: -270px;
+    margin-left: 40px;
+    float: left;
+}
+
+.etap13 ul {
+    margin-top: 4px;
+    margin-left: 20px;
+}
+
+.etap13 li {
+    margin-top: 30px;
+    margin-left: 20px;
+    font-size: 20px;
+    color:  black;
+}
+
+.etap14 i {
+    width: 6%;
+    height: 300px;
+    margin-top: -230px;
+    margin-left: -33px;
+    float: left;
+    color: green;
+}
+
+.etap15 {
+    width: 40%;
+    height: 300px;
+    margin-top: -270px;
+    margin-left: 410px;
+    float: left;
+}
+
+.etap15 h2 {
+    font-size: 18px;
+    margin-top: -38px;
+}
+
+.etap16 {
+    width: 20%;
+    height: 300px;
+    margin-top: -43px;
+    margin-left: px;
+    float: left;
+}
+
+.etap16 i {
+    color: red;
+    margin-left: 180px;
+
+}
+
+.etap17 {
+    width: 45%;
+    height: 450px;
+    float: left;
+    border-left: 1px solid black;
+}
+
+.etap17 h1 {
+    font-size: 23px;
+    text-align: center;
+    margin-top: 45px;
+    margin-left: -334px;
+}
+
+.etap18 {
+    width: 100%;
+    height: 50px;
+}
+
+.etap19 select {
+    float: left;
+    margin-left: 50px;
+    border-radius: 10px;
+    font-size: 23px;
+    margin-top: 20px;
+}
+
+.etap20 h3 {
+    float: left;
+    margin-left: 50px;
+    margin-top: 5px;
+}
+
+.etap21 select  {
+    float: left;
+    font-size: 24px;
+    border-radius: 10px;
+}
+
+.etap22 {
+    width: 100%;
+    height: 60px;
+}
+
+.etap22 h1 {
+    font-size: 22px;
+    margin-right: 28px;
+    margin-top: -15xp;
+}
+
+.etap22 p {
+    margin-top: -36px;
+    margin-left: 500px;
+}
+
+.etap23 {
+    margin-left: 54px;
+    margin-top: 20px;
+}
+
+.etap24  {
+   font-size: 13px; 
+}
+
+.etap24 h3 {
+    margin-top: 15px;
+    margin-left: 54px;
+}
+
+.etap24 span {
+    font-size: 15px;
+    margin-left: 54px;
+    margin-top: -10px;
+}
+
+.etap25 {
+    margin-left: 250px;
+    margin-top: -70px;
+}
+
+.etap26 {
+    margin-left: 53px;
+    margin-top: 10px;
+}
+
+.etap27 h1 {
+    float: left;
+    font-size: 20px;
+    margin-top: 35px;
+    margin-left: 52px;
+}
+
+.etap27 p {
+    float: left;
+    font-size: 17px;
+    margin-left: 210px;
+    margin-top: 45px;
+    color: green;
+}
+
+.etap27 i {
+    margin-top: 47px;
+    margin-left: 10px;
+}
+
+.etap27 p:hover {
+    margin-right: 10px;
+    color: greenyellow;
+}
+
+.etap29 {
+    width: 100%;
+    height: 480px;
+    background-image: url(../img/phonebgbanner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.9;
+}
+
+.etap30 {
+    width: 80%;
+    height: 480px;
+    background-color: white;
+    margin-left: 160px;
+    opacity: 0.6;
+    float: left;
+}
+
+.etap30 h1 {
+    font-size: 30px;
+    margin-left: 20px;
+}
+
+.etap31 {
+    width: 40%;
+    height: 300px;
+    float: left;
+    margin-left: 400px;
+    margin-top: -260px;
+}
+
+.etap32 {
+    width: 18%;
+    height: 60px;
+    background-color: black;
+    margin-top: 40px;
+    margin-left: 70px;
+    border-radius: 35px;
+    background-image: url(../img/Google_Play-Logo.wine.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.etap33 {
+    float: left;
+    width: 18%;
+    height: 60px;
+    background-color: black;
+    margin-top: -60px;
+    margin-left: 330px;
+    border-radius: 35px;
+    border: 1px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-image: url(../img/app-store-apple-phone-symbol-logo-icon-black-design-illustration-free-vector.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.etap34 {
+    float: left;
+    width: 18%;
+    height: 60px;
+    background-color: black;
+    margin-top: -60px;
+    margin-left: 600px;
+    border-radius: 35px;
+    border: 1px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-image: url(../img/faqbutton.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.etap35 {
+    width: 100%;
+    height: 700px;
+}
+
+.etap36 {
+    width: 26%;
+    height: 500px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border-radius: 50px;
+    border: 1 solid green;
+    background-color: #cff7e1;
+    margin-top: 100px;
+    margin-left: 160px;
+    float: left;
+}
+
+.etap36 h1 {
+    font-size: 18px;
+    text-align: center;
+    margin-top: 140px;
+}
+
+.etap38 {
+    width: 60%;
+    height: 60px;
+    background-color: green;
+    border-radius: 30px;
+    margin-left: 70px;
+    margin-top: 120px;
+}
+
+.etap38 p {
+    margin-top: 3px;
+    margin-left: 60px;
+    color: white;
+}
+
+.etap38:hover {
+    background-color: greenyellow;
+}
+
+.etap37 {
+    width: 53%;
+    height: 500px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border-radius: 50px;
+    border: 1 solid green;
+    background-color: #cff7e1;
+    margin-top: 100px;
+    margin-left: 30px;
+    float: left;
+}
+
+.etap37 img {
+
+    margin-top: 52px;
+    margin-left: -50px;
+}
+
+.etap37 h1 {
+    margin-top: -460px;
+    margin-left: 30px;
+    font-size: 26px;
+}
+
+.chart {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    background: conic-gradient(
+        #4caf50 0% 95%,
+        #ff9800 95% 100%
+    );
+    margin: 70px auto;
+    margin-left: 50px;
+    margin-left: 30px;
+}
+
+.chart::after {
+    content: "";
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    width: 50%;
+    height: 50%;
+    background:  #cff7e1;
+    border-radius: 50%;
+}
+
+.etap39 {
+    width: 67%;
+    height: 300px;
+    margin-top: -333px;
+    border-bottom-right-radius: 50px;
+    margin-left: 266px;
+}
+
+.etap39 li {
+    margin-left: -1px;
+    text-align: left;
+    font-size: 15px;
+}
+
+.etap43 {
+    width: 100%;
+    height: 240px;
+    background-color: rgb(244, 242, 242);
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+}
+
+.etap43 h1 {
+    text-align: center;
+}
+
+.etap44 {
+    width: 15%;
+    height: 196px;
+    float: left;
+    margin-left: 190px;
+}
+
+.etap44 img {
+    margin-left: 68px;
+}
+
+.etap44 h2  {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 47px;
+}
+
+.etap45 {
+    width: 15%;
+    height: 165px;
+    float: left;
+    border-left: 1px solid black;
+}
+
+.etap45 img {
+    margin-left: 68px;
+}
+
+.etap45 h2  {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.etap46 {
+    width: 15%;
+    height: 165px;
+    float: left;
+    border-left: 1px solid black;
+}
+
+.etap46 img {
+    margin-left: 68px;
+}
+
+.etap46 h2  {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.etap47 {
+    width: 15%;
+    height: 165px;
+    float: left;
+    border-left: 1px solid black;
+}
+
+.etap47 img {
+    margin-left: 68px;
+}
+
+.etap47 h2  {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.etap48 {
+    width: 15%;
+    height: 165px;
+    float: left;
+    border-left: 1px solid black;
+}
+
+.etap48 img {
+    margin-left: 68px;
+}
+
+.etap48 h2  {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.etap49 {
+    width: 100%;
+    height: 160px;
+}
+
+.etap49 ul  {
+    display: inline-block;
+    font-size: 16px;
+    margin-left: 120px;
+}
+
+.etap49 li {
+    text-align: left;
+    color: rgb(1, 79, 1);
+}
+
+.etap50 {
+    margin-top: 30px;
+    margin-left: 190px;
+    color: aliceblue;
+}
+
+.etap51 {
+    width: 100%;
+    height: 50px;
+    margin-top: -28px;
+}
+
+.etap51 ul {
+    margin-left: 53px;
+}
+
+.etap51 li {
+    margin-left: 140px;
+}
+
+.etap52 ul {
+    text-align: left;
+}
+
+.etpa52 li {
+    text-align: right;
+}
+
+.etap53 {
+    margin-top: 70px;
+    margin-left: 190px;
+    background-color: aliceblue;
+}
+
+.etap54 {
+    width: 100%;
+    height: 170px;
+    margin-top: 152px;
+}
+
+.etap55 {
+    width: 50%;
+    height: 170px;
+    float: left;
+}
+
+.etap55 ul {
+    margin-left: 120px;
+}
+
+.etap57 li {
+    margin-left: 93px;
+    margin-top: 10px;
+}
+
+.etap56 {
+    width: 50%;
+    height: 170px;
+    float: left;
+}
+
+.etap56 ul {
+    margin-left: 180px;
+}
+
+.etap56 li {
+    margin-left: 20px;
+}
+.etap58 {
+    width: 100%;
+    height: 160px;
+    background-color: rgb(39, 163, 27);
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+.etap58 img {
+    margin-left: 145px;
+}
+
+.etap58 h5 {
+    margin-left: 190px;
+}
+
+.etap58 p {
+    color: white;
+    margin-left: 1000px;
+    font-size: 15px;
+    margin-top: -75px;
+}
+
+::placeholder{
+    color: red;
+}
+
+/* mikro qarz */
+
+/* Resett */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* main stylingg */
+html,
+body {
+    font-family: sans-serif;
+}
+
+a {
+    color:white;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+    padding-bottom: 20px;
+}
+
+.azikk {
+    width: 100%;
+    height: 600px;
+    background-image: url(../img/ipoteka.jpg);
+    background-position: center;
+}
+
+.topp {
+    width: 50%;
+    height: 60px;
+    float: left;
+}
+
+.topp i {
+    color: white;
+    margin-left: 200px;
+    font-size: 20px;
+}
+
+.topp h1 {
+    color: white;
+    font-size: 14px;
+    margin-top: -18px;
+    margin-left: 235px;
+}
+
+.topp p {
+    color: white;
+    margin-top: -39px;
+    margin-left: 359px;
+}
+
+.mrazikk {
+    margin-left: 360px;
+}
+
+.topp h2 {
+    color: white;
+    font-size: 15px;
+    margin-top: -18px;
+    margin-left: 470px;
+}
+
+.topp h3 {
+    color: white;
+    font-size: 15px;
+    margin-top: -38px;
+    margin-left: 580px;
+}
+
+.lookk {
+    width: 93%;
+    height: 60px;
+    margin-top: -60px;
+    margin-left: 600px;
+}
+
+.lookk i {
+    margin-right: -270px;
+}
+
+.lookk hr {
+    margin-top: -20px;
+    margin-left: 234px;
+}
+
+.poorr {
+   
+    width: 69%;
+    height: 60px;
+    margin-top: -59px;
+    margin-left: 978px;
+}
+
+.didd i {
+    width: 10%;
+    height: 60px;
+    float: left;
+    font-size: 24px;
+    margin-left: 25px;
+    margin-top: 14px;
+}
+
+.tookk i {
+    width: 10px;
+    height: 60px;
+    float: left;
+    font-size: 22px;
+    margin-left: -20px;
+    margin-top: 15px;
+}
+
+.fleshh i {
+    width: 10%;
+    height: 60px;
+    float: left;
+    font-size: 24px;
+    margin-top: 14px;
+    margin-left: 15px
+}
+
+.facee i {
+    width: 10%;
+    height: 60px;
+    float: left;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-left: -20px;
+}
+
+
+.vipp select {
+    border-radius: 15px;
+    color: green;
+    margin-top: 15px;
+    font-size: 18px;
+    margin-left: 120px;
+}
+
+.cupp {
+    width: 100%;
+    height: 100px;  
+}
+
+.clachh { 
+    width: 40%;
+    height: 110px;
+    margin-left: 150px;
+    margin-top: -20px;
+    float: left;
+}
+
+.wantt {
+    width: 25%;
+    height: 50px;
+    margin-left: 550px;
+    margin-top: -80px;
+    background-color: white;
+    border-radius: 26px;
+    float: left;
+}
+
+.wantt i {
+    margin-top: 17px;
+    color: green;
+    padding-left:-10px;
+    margin-left: 350px;
+}
+
+.wantt input {
+    margin-left: 10px;
+    margin-top: -17px;
+    background-color: transparent;
+    border: 0;
+}
+
+.deepp {
+    width: 8%;
+    height: 50px;
+    background-color: rgb(61, 162, 27);
+    border-radius: 35px;
+    float: left;
+    margin-left: 1230px;
+    margin-top: -77px;
+}
+
+.deepp i {
+    color: white;
+    font-size: 25px;
+    margin-left: 20px;
+    margin-top: 12px;
+}
+
+.deepp select {
+    background-color: rgb(61, 162, 27);
+    border: 0;
+    margin-top: -10px;
+    color: white;
+    padding-top: 10px;
+}
+
+.enn {
+    padding-top: 20px;
+}
+
+.umnikk {
+    width: 100%;
+    height: 100px;
+}
+
+.stagee {
+    width: 78%;
+    height: 66px;
+    margin-left: 180px;
+    background-color: white;
+    border-radius: 40px;
+}
+
+li {
+    display: inline-block;
+    position: center;
+    margin-top: 25px;
+    text-align: center;
+    margin-left: 74px;
+}
+
+.mikroo {
+    width: 100%;
+    height: 200px;
+    color: white;
+}
+
+.mikroo li {
+    margin-top: 60px;
+    margin-left: 190px;
+    float: left;
+}
+
+.mikroo h2 {
+    margin-top: 57px;
+    margin-left: 10px;
+    float: left;
+}
+
+.hass {
+    margin-left: -260px;
+}
+
+h2.iff {
+    margin-left: -70px;
+}
+
+.givee {
+    margin-left: -420px;
+}
+
+h2.namm {
+    margin-left: -160px;
+}
+
+.zeroo {
+    margin-left: -520px; 
+}
+
+h1.quoo {
+    font-size: 40px;
+    margin-left: 220px;
+}
+
+.flipp {
+    width: 100%;
+    height: 3360.81px;
+}
+
+.left {
+    width: 20%;
+    height: 660px;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    margin-left: 180px;
+    box-shadow:  rgba(0, 0, 0, 0.24) 0px 3px 8px;;
+    float: left;
+}
+
+.left ul {
+    margin-top: 1px;
+    float: left;
+    margin-left: -50px;
+}
+
+.left  a {
+    float: left;
+    color:  rgb(61, 162, 27);
+}
+.left ul li{
+    border-bottom: 1px solid  rgb(61, 162, 27);
+}
+.left ul li :hover{
+    border-left: 5px solid  rgb(61, 162, 27);
+    margin-left: -10px;
+}
+
+.left hr{
+    width: 250px;
+    margin-top: 10px;
+    margin-left: 70px;
+    color: rgb(226, 224, 224);
+}
+
+.right {
+    width: 60%;
+    height: 2600px;
+    box-shadow:  rgba(0, 0, 0, 0.24) 0px 3px 8px;;
+    float: right;
+    border-radius: 40px;
+    margin-right: 80px;
+}
+
+.hop {
+    width: 100%;
+    height: 80px;
+    margin-left: 40px;
+    border-bottom: 1px solid  rgb(61, 162, 27);
+}
+
+.sed {
+    width: 50%;
+    height: 80px;
+    float: left;
+    margin-left: -30px;
+}
+
+.sed h1 {
+    font-size: 27px;
+    margin-top: 25px;
+    margin-left: 30px;
+}
+
+.en {
+    width: 50%;
+    height: 80px;
+    float: right;
+}
+
+.en i {
+    margin-top: 14px;
+    margin-left: 300px;
+    font-size: 25px;
+}
+
+.en h1 {
+    font-size: 18px;
+    margin-top: -23px;
+    margin-left: 340px;
+    color: rgb(147, 149, 150);
+}
+
+.en i:hover {
+    color:  rgb(61, 162, 27);
+    margin-top: 10px;
+}
+
+.lapshazik {
+    width: 100%;
+    height: 250px;
+}
+
+.pul {
+    width: 80%;
+    height: 204px;
+    border-radius: 30px;
+    margin-left: 70px;
+    box-shadow: -1px 2px 7px 0px rgba(7, 8, 8, 0.27);
+}
+
+.faal {
+    width: 30%;
+    height: 200px;
+    float: left;
+    margin-left: 40px;
+}
+
+.faal i {
+    color:  rgb(61, 162, 27);
+    margin-top: 60px;
+    margin-left: 80px;
+}
+
+.faal h1 {
+    color:  rgb(47, 129, 20);
+    font-size: 15px;
+    margin-top: 10px;
+    margin-left: 79px;
+}
+
+.faal p {
+    font-size: 15px;
+    margin-left: 36px;
+    margin-top: -10px
+}
+
+.Russ {
+    width: 30%;
+    height: 200px;
+    float: left;
+}
+
+.Russ i {
+    color:  rgb(61, 162, 27);
+    margin-top: 60px;
+    margin-left: 85px;
+}
+
+.Russ h1 {
+    color:  rgb(47, 129, 20);
+    font-size: 15px;
+    margin-top: 12px;
+    margin-left: 55px;
+}
+
+.Russ p {
+    font-size: 15px;
+    margin-left: 30px;
+    margin-top: -9px
+}
+
+.hipp {
+    width: 30%;
+    height: 200px;
+    float: left;
+}
+
+.libs {
+    width: 80%;
+    height: 600px;
+    margin-left: 70px;
+    border-radius: 30px;
+    box-shadow: -1px 2px 7px 0px rgba(7, 8, 8, 0.27);
+}

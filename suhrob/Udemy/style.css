@@ -1,0 +1,740 @@
+/* bosh etaplar */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    
+/* main styling */
+html,
+body {
+    font-family: sans-serif;
+}
+    
+.etap0 {
+    width: 100%;
+    height: 72px;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(6, 17, 118, .08), 0 4px 12px rgba(6, 17, 118, .08);
+    z-index: 2;
+}    
+
+.etap1 {
+    width: 62%;
+    height: 72px;
+    float: left;
+    margin-right: 160px;
+}
+
+.etap-1 {
+    width: 15%;
+    height: 72px;
+    background-image: url(./img/logo-udemy.svg);
+    background-repeat: no-repeat;
+    background-size: 100px;
+    background-position: 30px;
+    float: left;
+}
+
+.etap-2 {
+    width: 7%;
+    height: 72px;
+    float: left;
+}
+
+.etap-2 button {
+    padding: 5px;
+    border: 0;
+    border-radius: 5px;
+    background: #fff;
+    margin-top: 20px;
+}
+
+.etap-2 button:hover {
+    background-color: #6c28d23d;
+    color:  #6c28d280;
+}
+
+.etap-3 {
+    width: 75%;
+    height: 72px;
+    float: left;
+    margin-left: 20px;
+}
+
+.etap-3 input {
+    margin-top: 20px;
+    border-radius: 20px;
+    padding-top: 5px;
+    padding-left: 20px;
+}
+
+.etap2 {
+    width: 37%;
+    height: 72px;
+    float: right;
+    margin-top: -72px;
+}
+
+.etap1-1 {
+    width: 100%;
+    height: 72px;
+}
+
+.etap1-1 ul li {
+    display: inline-block;
+}
+
+.etap1-1 ul {
+    margin-top: 15px;
+}
+
+.etap1-1 li {
+    padding: 5px;
+}
+
+.etap1-1 button {
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.etap1-1 button:hover {
+    background-color: #8072e639;
+    color: #6d28d2;
+}
+
+.etap3 {
+    width: 100%;
+    height: 400px;
+    margin-top: 4px;
+}
+
+.etap3-1 {
+    width: 100%;
+    height: 400px;
+}
+
+.etap3-1 button {
+    text-align: left;
+    padding: 10px;
+    margin-top: 50px;
+    margin-left: 80px;
+    border: 0;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: #fff;
+    border-radius: 5px;
+    font-family: serif;
+    font-weight: 700;
+}
+
+.etap4 {
+    width: 100%;
+    height: 500px;
+    font-family: serif;
+}
+
+.etap4 h1 {
+    font-weight: 500;
+}
+
+.etap4 h5 {
+    font-weight: 400;
+    font-family: sans-serif;
+}
+
+.col {
+    padding:   90px 1px;
+    height: 324px;
+    background-color: #fff;
+    color: #fff;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(128, 128, 128, 0.199);
+}
+
+.col:hover {
+    background-color: #f1efef90;
+    cursor: pointer;
+}
+
+.etap5 {
+    width: 95%;
+    padding: 100px;
+    background-color: #fff;
+    margin-top: -90px;
+    margin-left: 10px;
+    border-radius: 5px;
+    background-image: url(./img/career-card-fswd.webp);
+    background-size: 400px;
+}
+
+.col h4 {
+    color: black;
+    margin-top: 10px;
+    margin-left: 10px;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.col ul {
+    margin-left: -21px;
+}
+
+.col button {
+    border: 1px solid rgba(128, 128, 128, 0.199);
+    background-color: transparent;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+
+.etap6 {
+    width: 95%;
+    padding: 100px;
+    background-color: #fff;
+    margin-top: -90px;
+    margin-left: 10px;
+    border-radius: 5px;
+    background-image: url(./img/career-card-digitalmarketer.webp);
+    background-size: 400px;
+}
+
+.etap7 {
+    width: 95%;
+    padding: 100px;
+    background-color: #fff;
+    margin-top: -90px;
+    margin-left: 10px;
+    border-radius: 5px;
+    background-image: url(./img/career-card-data-scientist.webp);
+    background-size: 400px;
+}
+
+.etap4 button {
+    margin-top: 10px;
+    padding: 7px;
+}
+
+.etap8 {
+    width: 100%;
+    height: 50px;
+}
+
+.etap8 button {
+    margin-top: 10px;
+    padding: 7px;
+    background-color: #fff;
+    margin-left: -8px;
+}
+
+.etap8 button:hover {
+    background-color: #6c28d2de;
+}
+
+.etap9 {
+    width: 100%;
+    height: 150px;
+
+    margin-top: 40px;
+}
+
+.etap10 {
+    width: 100%;
+    height: 150px;
+}
+
+.etap10 h1 {
+    font-family: serif;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.etap10 h4 {
+    color: #595c73;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.etap10 ul {
+    margin-left: -53px;
+    margin-top: 30px;
+}
+
+.etap10 li {
+    margin-left: 20px;
+    font-weight: 700;
+}
+
+.etap10 ul li:hover {
+    color: #595c73;
+}
+
+.etap11 {
+    width: 100%;
+    height: 100px;
+    margin-top: -15px;
+    background-color: #b9bbc823;
+}
+
+.etap0-0 {
+    margin-top: 5px;
+    margin-left: 112px;
+}
+
+.activee {
+    border-bottom: 2px solid #000;
+    padding-bottom: 20px;
+}
+
+#carouselExample {
+    margin-top: 20px;
+}
+
+.etap12 {
+    width: 96%;
+    height: 100px;
+}
+
+.etap12 button {
+    border-radius: 50px;
+    border: 0;
+    background-color: #e9eaf2;
+}
+
+.etap12 button:hover {
+    background-color:  #e9eaf2;
+}
+
+.etap13 {
+    width: 100%;
+    height: 100px;
+}
+
+.etap13 button {
+    border-radius: 50px;
+    border: 0;
+    background-color: #e9eaf2;
+}
+
+.etap13 button:hover {
+    background-color:  #e9eaf2;
+}
+
+.card {
+    position: relative;
+    margin-top: 90px;
+    margin-left: 150px;
+}
+
+.etap14 {
+    width: 100%;
+    height: 430px;
+    background-color: #b9bbc823;
+}
+
+.col {
+    padding:   90px 1px;
+    height: 390px;
+    background-color: #fff;
+    color: #fff;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(70, 70, 70, 0.199);
+}
+
+.col:hover {
+    background-color: #fff;
+}
+
+.wet1 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/1.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.wet2 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/2.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.wet3 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/3.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.wet4 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/4.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.wet5 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/4.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.wet6 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/5.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.wet7 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/6.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.wet8 {
+    width: 108.7%;
+    height: 200px;
+    background-image: url(./img/5724784_611c_2.webp);
+    background-position: center;
+    background-size: 355px;
+    margin-top: -90px;
+    margin-left: -13px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.etap17 {
+    width: 100%;
+    height: 80px;
+    background-color: #b9bbc823;
+    margin-top: 11px;
+}
+
+.etap17 button {
+    background-color: #fff;
+    color: #6d28d2;
+    border: 1px solid #6d28d2;
+    padding: 7px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 105px;
+}
+
+.etap17 button:hover {
+    background-color: #6c28d22d;
+}
+
+.etap18 {
+    width: 100%;
+    height: 230px;
+    margin-top: 100px;
+}
+
+.etap18 h3 {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 400;
+    color:  #595c73;
+}
+
+.etap18 ul {
+    margin-top: 40px;
+    margin-left: 200px;
+}
+
+.etap18 li {
+    margin-left: 40px;
+}
+
+.etap19 {
+    width: 100%;
+    height: 380px;
+}
+
+.etap20 {
+    width: 100%;
+    height: 350px;
+}
+
+.col {
+    padding:   90px 1px;
+    height: 390px;
+    background-color: #fff;
+    color: #fff;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(70, 70, 70, 0.199);
+}
+
+.col:hover {
+    background-color: #fff;
+}
+
+.lang1 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang1.webp);
+    background-size: 250px;
+}
+
+.lang2 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang2.webp);
+    background-size: 250px;
+}
+
+.lang3 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang3.webp);
+    background-size: 255px;
+    background-repeat: no-repeat;
+}
+
+.lang4 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang4.webp);
+    background-size: 255px;
+}
+
+.lang5 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang5.webp);
+    background-size: 255px;
+    border: 1px solid #595c73;
+}
+
+.etap21 {
+    width: 100%;
+    height: 350px;
+}
+
+.color-black{
+    color: #000 !important;
+}
+
+.lang6 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang6.webp);
+    background-size: 250px;
+}
+
+.lang7 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang7.webp);
+    background-size: 250px;
+}
+
+.lang8 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang8.webp);
+    background-size: 255px;
+    background-repeat: no-repeat;
+}
+
+.lang9 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/950390_270f_3.jpg);
+    background-size: 255px;
+}
+
+.lang10 {
+    width: 110.3%;
+    height: 140px;
+    background-color: #6d28d2;
+    margin-top: -90px;
+    margin-left: -12px;
+    background-image: url(./img/lang10.jpg);
+    background-size: 255px;
+    border: 1px solid #595c73;
+}
+
+.etap22 {
+    width: 100%;
+    height: 880px;
+    background-color: #b9bbc849;
+    margin-top: 50px;
+}
+
+.etap23 {
+    width: 50%;
+    height: 490px;
+    float: left;
+}
+
+.etap23 ul li {
+    display: block;
+}
+
+.etap23 ul {
+    margin-left: 75px;
+}
+
+.etap23 li {
+    margin-top: 10px;
+}
+
+.etap23 button {
+    padding: 78px 270px;
+    border: 0;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.etap23 button:hover {
+    border-left: 10px solid  #a435f0;
+}
+
+.etap24 {
+    width: 50%;
+    height: 490px;
+    float: right;
+}
+
+.but1 {
+    width: 127,5px;
+    height: 10px;
+    float: left;
+}
+
+.but2 {
+    width: 127,5px;
+    height: 10px;
+    float: left;
+    text-align: left;
+}
+
+.but3 {
+    width: 127,5px;
+    height: 10px;
+    float: left;
+}
+
+.but4 {
+    width: 127,5px;
+    height: 10px;
+    float: left;
+    text-align: left;
+}
+
+.but4 a:hover {
+    background-color: #6c28d23b;
+}
+
+.but5 {
+    width: 127,5px;
+    height: 10px;
+    float: left;
+}
+
+.but6 {
+    width: 127,5px;
+    height: 10px;
+    float: left;
+    text-align: left;
+}
+
+.but6 a:hover {
+    background-color: #6c28d23b;
+}
+
+.but7 {
+    width: 127,5px;
+    height: 10px;
+    float: left;
+}
+
+.but8 {
+    width: 127,5px;
+    height: 10px;
+    float: right;
+    text-align: left;
+}
+
+.but8 a:hover {
+    background-color: #6c28d23b;
+}
+
+.etap25 {
+    width: 100%;
+    height: 750px;
+}
+
+.etap25 ul li {
+    display: block;
+}

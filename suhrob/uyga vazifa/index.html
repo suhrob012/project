@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+</head>
+<body>
+    
+    <form class="row g-3 needs-volidation" novolidate>
+        <div class="col-md-6">
+            <label for="validationCustom01" class="form-label">first name</label>
+            <input type="text" class="form-control" id="validationCustom01" value="ism" required>
+            <div class="valid-feedback">
+                looks good ! 
+            </div>
+        </div>
+        <div class="col-md-6">
+            <label for="validationCustom02" class="form-label">last name</label>
+            <input type="text" class="form-control" id="validationCustom02" value="familiya" required>
+            <div class="valid-feedback">
+                Looks good!
+            </div>
+        </div>
+        <div class="col-md-12">
+            <label for="validationCustomUsername" class="form-label">Username</label>
+            <div class="input-group has-validation">
+                <span class="input-group-text" id="inputGroupPrepend">@</span>
+                <input type="text" class="form-control" id="validationCustomUsername" aria-describedby="input">
+                <div class="invalid-feedback">
+                    Plaese choose a Username.
+                </div>
+            </div>
+        </div>
+        <div class="col-md-12">
+            <label for="validationCustom03" class="form-label">Email</label>
+            <input type="email" class="form-control" id="validationCustom03" value="you@example.com" required>
+            <div class="valid-feedback">
+                Looks good!
+            </div>
+        </div>
+        <div class="col-md-12">
+            <label for="validationCustom04" class="form-label">Address</label>
+            <input type="text" class="form-control" id="validationCustom04" value="1234 green st">
+            <div class="valid-feedback">
+                Looks good!
+            </div>
+        </div>
+        <div class="col-md-12">
+            <label for="validationCustom05" class="form-label">Address2</label>
+            <input type="text" class="form-control" id="validationCustom05" value="1234 grenwich st">
+            <div class="valid-feedback">
+                Looks good!
+            </div>
+        </div>
+        <div class="col-md-4">
+            <label for="validationCustom06" class="form-label">Country</label>
+            <select class="form-select" id="validationCustom06" required>
+              <option selected disabled value="">Choose...</option>
+              <option>...</option>
+            </select>
+            <div class="invalid-feedback">
+              Please select a valid state.
+            </div>
+          </div>
+          <div class="col-md-4">
+            <label for="validationCustom07" class="form-label">State</label>
+            <select class="form-select" id="validationCustom07" required>
+              <option selected disabled value="">Choose...</option>
+              <option>...</option>
+            </select>
+            <div class="invalid-feedback">
+              Please select a valid state.
+            </div>
+          </div>
+          <div class="col-md-4">
+            <label for="validationCustom08" class="form-label">Zip</label>
+            <input type="text" class="form-control" id="validationCustom08" value="">
+        </div>
+        <div class="col-md-3">
+            <label for="validationCustom09" class="form-label">Zip</label>
+            <input type="text" class="form-control" id="validationCustom09" required>
+            <div class="invalid-feedback">
+              Please provide a valid zip.
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+              <label class="form-check-label" for="invalidCheck">
+                Agree to terms and conditions
+              </label>
+              <div class="invalid-feedback">
+                You must agree before submitting.
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <button class="btn btn-primary" type="submit">Submit form</button>
+          </div>
+    </form>
+
+    <script>
+        // Example starter JavaScript for disabling form submissions if there are invalid fields
+    (() => {
+      'use strict'
+    
+      // Fetch all the forms we want to apply custom Bootstrap validation styles to
+      const forms = document.querySelectorAll('.needs-validation')
+    
+      // Loop over them and prevent submission
+      Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+          if (!form.checkValidity()) {
+            event.preventDefault()
+            event.stopPropagation()
+          }
+    
+          form.classList.add('was-validated')
+        }, false)
+      })
+    })()
+    </script>
+
+</body>
+</html>
+
+
+<div class="etap15">
+  <div class="container">
+      <div class="row">
+          <div class="col">
+              <div class="wet1"></div>
+              <h4 style="font-weight: 700; font-size: 17px;">The complete AI Guide:Learn ChatGPT,
+                  Generative AI & More</h4>
+              <h4 style="font-size: 14px; color: #787879;">Julian Melason, Benza Maman, Leap...
+                  </h4>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: 11px;">
+                      4.5 ★★★★☆ (50,354)
+                  </p>
+                  <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px;">$49.99</h4>
+                  <button
+                      style="padding: 2px 8px; margin-left: 5px; color: #0d5261; font-weight: bold; border: 0; background-color: #c2e9eb;">Bestseller</button>
+          </div>
+          <div class="col">
+              <div class="wet2"></div>
+              <h4 style="font-weight: 700; font-size: 15px;">The Complete AI-Powered Copywriting Course & ChatGPT Course</h4>
+              <h4 style="font-size: 14px; color: #787879;">Ing. Tomas Maravek, Learn Digital...</h5>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: 11px;">
+                     4.4 ★★★★☆ (1,935)
+                  </p>
+              <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px;">$15.99</h4>
+              <button style="padding: 2px 8px; margin-top: 3px; margin-left: 5px; color: #0d5261; font-weight: bold; border: 0; background-color: #c2e9eb;">Bestseller</button>
+          </div>
+          <div class="col">
+              <div class="wet3"></div>
+              <h4 style="font-weight: 700; font-size: 17px;">ChatGPT, DeepSeek, Grok and 30+ More AI Marketing Assistants</h4>
+              <h4 style="font-size: 14px; color: #787879;">Anton Voroniuk...</h5>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: 11px;">
+                     4.5 ★★★★☆ (50,354)
+                  </p>
+              <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px;">$49.99</h4>
+              <button style="padding: 2px 8px; margin-left: 5px; color: #0d5261; font-weight: bold; border: 0; background-color: #c2e9eb;">Bestseller</button>
+          </div>
+          <div class="col">
+              <div class="wet4"></div>
+              <h4 style="font-weight: 700; font-size: 17px;">The complete AI Guide:Learn ChatGPT, Generative AI & More</h4>
+              <h4 style="font-size: 14px; color: #787879;">Julian Melason, Benza Maman, Leap...</h5>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: 11px;">
+                     4.2 ★★★★☆ (50,354)
+                  </p>
+              <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px;">$11.99</h4>
+              <button style="padding: 2px 8px; margin-left: 5px; color: #0d5261; font-weight: bold; border: 0; background-color: #c2e9eb;">Bestseller</button>
+          </div>
+      </div>
+  </div>
+</div>  
+
+<div class="etap20">
+  <div class="container">
+      <div class="row">
+          <div class="col" style="border: 0; height: 350pxpx;">
+              <div class="lang1"></div>
+              <h4 style="margin-left: -13px; font-size: 14px; font-weight: bold;">100 Days of Code: The Complete Python Pro Bootcamp</h4>
+              <h4 style="font-size: 14px; color: #787879; margin-left: -14px;">Dr.Angela Yu, Developer </h4>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: -14px;">
+                      4.7 ★★★★☆ (382,958)
+                   </p>
+               <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px; margin-left: -14px;">$74.99</h4>
+               <button style="padding: 2px 8px; margin-left: -14px; color: #fff; font-weight: bold; border: 0; background-color: #6d28d2;">Bestseller</button>
+          </div>
+          <div class="col" style="border: 0; height: 350px;">
+              <div class="lang2"></div>
+              <h4 style="margin-left: -13px; font-size: 14px; font-weight: bold;">The Complete Full-Stack Web Development Bootcamp</h4>
+              <h4 style="font-size: 14px; color: #787879; margin-left: -14px;">Dr.Angela Yu, Developer </h4>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: -14px;">
+                      4.7 ★★★★☆ (446,936)
+                   </p>
+               <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px; margin-left: -14px;">$74.99</h4>
+               <button style="padding: 2px 8px; margin-left: -14px; color: #fff; font-weight: bold; border: 0; background-color: #6d28d2;">Bestseller</button>
+          </div>
+          <div class="col" style="border: 0; height: 350px;">
+              <div class="lang3"></div>
+              <h4 style="margin-left: -13px; font-size: 14px; font-weight: bold;">[NEW] Ultimate AWS Certified Cloud Practitioner CLF-C02</h4>
+              <h4 style="font-size: 14px; color: #787879; margin-left: -14px;">Stephane Maare, AWS Certified </h4>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: -14px;">
+                      4.7 ★★★★☆ (258,113)
+                   </p>
+               <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px; margin-left: -14px;">$89.99</h4>
+               <button style="padding: 2px 8px; margin-left: -14px; color: #fff; font-weight: bold; border: 0; background-color: #6d28d2;">Bestseller</button>
+          </div>
+          <div class="col" style="border: 0; height: 350px;">
+              <div class="lang4"></div>
+              <h4 style="margin-left: -13px; font-size: 14px; font-weight: bold;">Ultimate AWS Certified Solutions Architect Associate </h4>
+              <h4 style="font-size: 14px; color: #787879; margin-left: -14px;">Stephane Maare, AWS Certified </h4>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: -14px;">
+                      4.7 ★★★★☆ (258,113)
+                   </p>
+               <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px; margin-left: -14px;">$89.99</h4>
+               <button style="padding: 2px 8px; margin-left: -14px; color: #fff; font-weight: bold; border: 0; background-color: #6d28d2;">Bestseller</button>
+          </div>
+          <div class="col" style="border: 0; height: 350px;">
+              <div class="lang5"></div>
+              <h4 style="margin-left: -13px; font-size: 14px; font-weight: bold;">The Complete Python Bootcamp From Zero to Hero in Python</h4>
+              <h4 style="font-size: 14px; color: #787879; margin-left: -14px;">Jose Portilla, Pierian Training</h4>
+                  <p style="color: #f5a623; font-size: 15px; margin-left: -14px;">
+                      4.6 ★★★★☆ (542,599)
+                   </p>
+               <h4 style="font-weight: 600; font-size: 17px; margin-top: -5px; margin-left: -14px;">$74.99</h4>
+               <button style="padding: 2px 8px; margin-left: -14px; color: #fff; font-weight: bold; border: 0; background-color: #6d28d2;">Premium</button>
+          </div>
+      </div>
+  </div>
+</div>
+
+<button class="button1" style="padding: 46px 275px;">
+    <img src="./img/hands-on-practice.webp" style="width: 80px; margin-left: -380px;" alt="">
+</button>
+
+
